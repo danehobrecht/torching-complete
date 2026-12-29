@@ -1,4 +1,4 @@
-module nor (in, in_1, out);
+module NORGate (in, in_1, out);
     input in;
     input in_1;
     output out;

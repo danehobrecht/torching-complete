@@ -1,4 +1,4 @@
-module xor (in, in_1, out);
+module XORGate (in, in_1, out);
     input in;
     input in_1;
     output out;

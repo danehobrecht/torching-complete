@@ -1,4 +1,4 @@
-module secondzmcycle (in, in_1, out);
+module SecondCycle (in, in_1, out);
     input in;
     input in_1;
     output out;

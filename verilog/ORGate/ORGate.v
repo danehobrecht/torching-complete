@@ -1,4 +1,4 @@
-module or (in, in_1, out);
+module ORGate (in, in_1, out);
     input in;
     input in_1;
     output out;

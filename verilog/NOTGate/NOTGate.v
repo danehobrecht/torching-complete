@@ -1,4 +1,4 @@
-module not (in, out);
+module NOTGate (in, out);
     input in;
     output out;
     wire wire_256;

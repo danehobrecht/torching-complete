@@ -1,0 +1,25 @@
+module BiggerANDGate (in, in_1, in_2, out);
+    input in;
+    input in_1;
+    input in_2;
+    output out;
+    wire wire_266;
+    wire wire_256;
+    wire wire_258;
+    wire wire_260;
+    wire wire_270;
+    wire wire_268;
+    wire wire_262;
+    wire wire_272;
+    wire wire_264;
+    assign wire_266 = in;
+    assign wire_260 = in_1;
+    assign wire_256 = in_2;
+    assign out = wire_272;
+    TC_Or # (.WORD_WIDTH(1)) TC_Or_4 (.in0(wire_262), .in1(wire_258), .out(wire_264));
+    TC_Nor # (.WORD_WIDTH(1)) TC_Nor_1 (.in0(wire_270), .in1(wire_264), .out(wire_272));
+    TC_Or # (.WORD_WIDTH(1)) TC_Or_5 (.in0(wire_268), .in1(wire_268), .out(wire_270));
+    TC_Not # (.WORD_WIDTH(1)) TC_Not_0 (.in(wire_266), .out(wire_268));
+    TC_Not # (.WORD_WIDTH(1)) TC_Not_3 (.in(wire_260), .out(wire_262));
+    TC_Not # (.WORD_WIDTH(1)) TC_Not_2 (.in(wire_256), .out(wire_258));
+endmodule
