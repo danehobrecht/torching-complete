@@ -1,0 +1,25 @@
+module FullAdder (in, in_1, in_2, sum, carry);
+    input in;
+    input in_1;
+    input in_2;
+    output sum;
+    output carry;
+    wire wire_266;
+    wire wire_256;
+    wire wire_258;
+    wire wire_260;
+    wire wire_270;
+    wire wire_268;
+    wire wire_262;
+    wire wire_264;
+    assign wire_260 = in;
+    assign wire_258 = in_1;
+    assign wire_256 = in_2;
+    assign sum = wire_266;
+    assign carry = wire_270;
+    TC_Xor # (.WORD_WIDTH(1)) TC_Xor_2 (.in0(wire_262), .in1(wire_268), .out(wire_270));
+    TC_And # (.WORD_WIDTH(1)) TC_And_0 (.in0(wire_264), .in1(wire_256), .out(wire_268));
+    TC_Xor # (.WORD_WIDTH(1)) TC_Xor_3 (.in0(wire_260), .in1(wire_258), .out(wire_264));
+    TC_Xor # (.WORD_WIDTH(1)) TC_Xor_1 (.in0(wire_264), .in1(wire_256), .out(wire_266));
+    TC_And # (.WORD_WIDTH(1)) TC_And_4 (.in0(wire_260), .in1(wire_258), .out(wire_262));
+endmodule
